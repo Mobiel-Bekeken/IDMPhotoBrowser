@@ -6,3 +6,5 @@ Built as the local pop target in the root Package.swift.
 
 The include directory uses forwarding headers to expose the original headers
 without exposing implementation files as public headers.
+The module umbrella header is a regular file so relative imports resolve
+consistently when SwiftPM builds this library as an app dependency.
