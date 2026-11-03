@@ -3,7 +3,7 @@ import PackageDescription
 
 let package = Package(
     name: "IDMPhotoBrowser",
-    defaultLocalization: "en",    
+    defaultLocalization: "en",
     platforms: [
         .iOS(.v15)
     ],
@@ -12,19 +12,49 @@ let package = Package(
             name: "IDMPhotoBrowser",
             targets: ["IDMPhotoBrowser"]
         ),
+        .library(name: "pop", targets: ["pop"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/SDWebImage/SDWebImage.git", from: "5.1.0"),        
+        .package(url: "https://github.com/SDWebImage/SDWebImage.git", from: "5.1.0"),
         .package(url: "https://github.com/Mobiel-Bekeken/DACircularProgress.git", from: "2.3.3"),
-        .package(url: "https://github.com/Mobiel-Bekeken/pop.git", from: "1.0.13"),    
-],
+    ],
     targets: [
+        .target(
+            name: "pop",
+            path: "Vendor/pop",
+            exclude: ["LICENSE", "PATENTS", "README.md"],
+            sources: [
+                "pop/POPAnimatableProperty.mm",
+                "pop/POPAnimation.mm",
+                "pop/POPAnimationEvent.mm",
+                "pop/POPAnimationExtras.mm",
+                "pop/POPAnimationRuntime.mm",
+                "pop/POPAnimationTracer.mm",
+                "pop/POPAnimator.mm",
+                "pop/POPBasicAnimation.mm",
+                "pop/POPCGUtils.mm",
+                "pop/POPCustomAnimation.mm",
+                "pop/POPDecayAnimation.mm",
+                "pop/POPGeometry.mm",
+                "pop/POPLayerExtras.mm",
+                "pop/POPMath.mm",
+                "pop/POPPropertyAnimation.mm",
+                "pop/POPSpringAnimation.mm",
+                "pop/POPVector.mm",
+                "pop/WebCore/TransformationMatrix.cpp"
+            ],
+            publicHeadersPath: "include",
+            cSettings: [
+                .headerSearchPath("include"),
+                .headerSearchPath("pop/WebCore")
+            ]
+        ),
         .target(
             name: "IDMPhotoBrowser",
             dependencies: [
                 .product(name: "DACircularProgress", package: "DACircularProgress"),
                 .product(name: "SDWebImage", package: "SDWebImage"),
-                .product(name: "pop", package: "pop")
+                "pop"
             ],
             path: ".",
             sources: [

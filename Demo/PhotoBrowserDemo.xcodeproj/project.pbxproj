@@ -22,7 +22,6 @@
 		727988B1187B3B5400966C66 /* IDMPBLocalizations.bundle in Resources */ = {isa = PBXBuildFile; fileRef = 727988B0187B3B5400966C66 /* IDMPBLocalizations.bundle */; };
 		727988B7187B3CF100966C66 /* IDMPhotoBrowser.podspec in Resources */ = {isa = PBXBuildFile; fileRef = 727988B6187B3CF100966C66 /* IDMPhotoBrowser.podspec */; };
 		766DB3E92FA88F4700B96485 /* DACircularProgress in Frameworks */ = {isa = PBXBuildFile; productRef = 766DB3E82FA88F4700B96485 /* DACircularProgress */; };
-		766DB3EF2FA8958E00B96485 /* pop in Frameworks */ = {isa = PBXBuildFile; productRef = 766DB3EE2FA8958E00B96485 /* pop */; };
 		766DB3F22FA89C8500B96485 /* pop in Frameworks */ = {isa = PBXBuildFile; productRef = 766DB3F12FA89C8500B96485 /* pop */; };
 		76D5B2FA2FA87E0200A0F857 /* SDWebImage in Frameworks */ = {isa = PBXBuildFile; productRef = 76D5B2F92FA87E0200A0F857 /* SDWebImage */; };
 		76D5B2FD2FA87E1A00A0F857 /* DACircularProgress in Frameworks */ = {isa = PBXBuildFile; productRef = 76D5B2FC2FA87E1A00A0F857 /* DACircularProgress */; };
@@ -150,7 +149,6 @@
 				D1A193581758F37B00CE615F /* libz.1.2.5.dylib in Frameworks */,
 				D1A193591758F37B00CE615F /* libz.dylib in Frameworks */,
 				76D5B2FA2FA87E0200A0F857 /* SDWebImage in Frameworks */,
-				766DB3EF2FA8958E00B96485 /* pop in Frameworks */,
 				D1B43D551721876000D8B807 /* QuartzCore.framework in Frameworks */,
 				4C6F97C914AF750400F8389A /* MessageUI.framework in Frameworks */,
 				4C6F979214AF734900F8389A /* UIKit.framework in Frameworks */,
@@ -376,7 +374,7 @@
 			packageReferences = (
 				76D5B2F82FA87E0200A0F857 /* XCRemoteSwiftPackageReference "SDWebImage" */,
 				766DB3E72FA88F4700B96485 /* XCRemoteSwiftPackageReference "DACircularProgress" */,
-				766DB3F02FA89C8500B96485 /* XCRemoteSwiftPackageReference "pop" */,
+				766DB3F02FA89C8500B96485 /* XCLocalSwiftPackageReference ".." */,
 			);
 			productRefGroup = 4C6F978E14AF734900F8389A /* Products */;
 			projectDirPath = "";
@@ -731,21 +729,9 @@
 				minimumVersion = 2.3.2;
 			};
 		};
-		766DB3ED2FA8958E00B96485 /* XCRemoteSwiftPackageReference "pop" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/Mobiel-Bekeken/pop.git";
-			requirement = {
-				branch = master;
-				kind = branch;
-			};
-		};
-		766DB3F02FA89C8500B96485 /* XCRemoteSwiftPackageReference "pop" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/Mobiel-Bekeken/pop.git";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 1.0.13;
-			};
+		766DB3F02FA89C8500B96485 /* XCLocalSwiftPackageReference ".." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ..;
 		};
 		76D5B2F82FA87E0200A0F857 /* XCRemoteSwiftPackageReference "SDWebImage" */ = {
 			isa = XCRemoteSwiftPackageReference;
@@ -771,14 +757,9 @@
 			package = 766DB3E72FA88F4700B96485 /* XCRemoteSwiftPackageReference "DACircularProgress" */;
 			productName = DACircularProgress;
 		};
-		766DB3EE2FA8958E00B96485 /* pop */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 766DB3ED2FA8958E00B96485 /* XCRemoteSwiftPackageReference "pop" */;
-			productName = pop;
-		};
 		766DB3F12FA89C8500B96485 /* pop */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 766DB3F02FA89C8500B96485 /* XCRemoteSwiftPackageReference "pop" */;
+			package = 766DB3F02FA89C8500B96485 /* XCLocalSwiftPackageReference ".." */;
 			productName = pop;
 		};
 		76D5B2F92FA87E0200A0F857 /* SDWebImage */ = {

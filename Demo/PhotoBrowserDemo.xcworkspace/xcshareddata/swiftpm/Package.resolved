@@ -1,22 +1,13 @@
 {
-  "originHash" : "1bf0cb16d7b51908abee5a763961c2799e1f5044d41563d7c219bcef18022d18",
+  "originHash" : "701badce851f949e68b1ee6afc381ed46e5a2a67ff522ce9b4cd040188178209",
   "pins" : [
     {
       "identity" : "dacircularprogress",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Mobiel-Bekeken/DACircularProgress.git",
       "state" : {
-        "revision" : "2e207657acb473779c5f6722653505420c0bab28",
-        "version" : "2.3.2"
-      }
-    },
-    {
-      "identity" : "pop",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/Mobiel-Bekeken/pop.git",
-      "state" : {
-        "revision" : "677fa4808d592a27a8238d77a231f71b7d68eae9",
-        "version" : "1.0.13"
+        "revision" : "c03bc3282cef1b77b1956a5b0dda64a84ecc4888",
+        "version" : "2.3.4"
       }
     },
     {
